@@ -14,7 +14,7 @@ Experience in developing microserv ices for device management service, home and 
 
 Professional Experience
 
-SOFTWARE DEVELOPER | FIREEYE CYBER SECURITY | OCTOBER 2020 – DECEMBER 2023
+SOFTWARE DEVELOPER | FIREEYE CYBER SECURITY | OCTOBER 2020 – PRESENT
 * Developed and Designed a sophisticated home automation IoT solution MirAIe leveraging cloud-based IoT infrastructure and technologies. 
 * Integrated cloud based Matter protocol in existing IOT service of MirAIe platform.
 * Developed and deployed microservices of Device Management Service, Home Management Service.
